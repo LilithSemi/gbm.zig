@@ -5,8 +5,8 @@
     .fingerprint = 0xd6111077e2525907,
     .dependencies = .{
         .nvidia = .{
-            .url = "git+https://git.lilithsemi.com/LilithSemi/nvidia.zig#c8cb9f94fd8a3ce2b1added981bc1aff33be4f64",
-            .hash = "nvidia-0.1.0-nX_09_EODACTjQ0rgOrWL9kkUs2WJhusYQOo4DaJc-N7",
+            .url = "git+https://git.lilithsemi.com/LilithSemi/nvidia.zig#ff7ad6a666330fb4b443d5f4f80650775b05f3ae",
+            .hash = "nvidia-0.1.0-nX_09-4lDADLwx4FzpYXuK9fR1DzW7LVj8Egkrl9kXLm",
         },
         .drm = .{
             .url = "git+https://git.lilithsemi.com/LilithSemi/drm.zig#2052f9db78f1ceddc7fd378aaf464467adcd3ee8",
